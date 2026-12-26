@@ -1,0 +1,28 @@
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large datasets & local archives
+*.zip
+*.tar.gz
+*.7z
+
+# Uncomment below if moving trained weights to GitHub Releases or Git LFS
+# *.h5
+# *.keras
+# *.pt
+# *.pth
